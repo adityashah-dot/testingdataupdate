@@ -1,0 +1,3379 @@
+[
+{
+"no": 1,
+"name": "Amity Online",
+"pages": [
+"amity-university-online",
+"amity-university-online/courses",
+"amity-university-online/fees",
+"amity-university-online/admission",
+"amity-university-online/scholarship",
+"amity-university-online/online-mba",
+"amity-university-online/online-mca",
+"amity-university-online/online-bca",
+"amity-university-online/online-bba",
+"amity-university-online/online-b-com",
+"amity-university-online/online-b-com/international-finance-accounting",
+"amity-university-online/online-ba"
+]
+},
+{
+"no": 2,
+"name": "CGC Landran",
+"pages": [
+"cgc-landran",
+"cgc-landran/courses",
+"cgc-landran/admission",
+"cgc-landran/bca",
+"cgc-landran/bsc",
+"cgc-landran/cgc-landran-mba"
+]
+},
+{
+"no": 3,
+"name": "CGC University",
+"pages": [
+"cgc-jhanjeri"
+]
+},
+{
+"no": 4,
+"name": "CU Online",
+"pages": [
+"chandigarh-university-online",
+"chandigarh-university-online/courses",
+"chandigarh-university-online/admission",
+"chandigarh-university-online/bca",
+"chandigarh-university-online/bajmc",
+"chandigarh-university-online/ma",
+"chandigarh-university-online/majmc",
+"chandigarh-university-online-fees"
+]
+},
+{
+"no": 5,
+"name": "CU",
+"pages": [
+"chandigarh-university",
+"chandigarh-university/courses",
+"chandigarh-university/admission",
+"chandigarh-university/placement",
+"chandigarh-university/scholarship",
+"chandigarh-university-infrastructure-2026",
+"chandigarh-university/b.e.",
+"chandigarh-university/mba",
+"chandigarh-university/mca",
+"chandigarh-university/bba",
+"chandigarh-university/bca",
+"chandigarh-university/b-com",
+"chandigarh-university/b-sc",
+"chandigarh-university/b-a",
+"chandigarh-university/ba-llb",
+"chandigarh-university/be/computer-science-and-engineering-artificial-intelligence-data-science"
+]
+},
+{
+"no": 6,
+"name": "IGNOU",
+"pages": [
+"ignou",
+"ignou/courses",
+"ignou/admission",
+"ignou/distance-ba",
+"ignou/distance-bba",
+"ignou/distance-bca",
+"ignou/mba"
+]
+},
+{
+"no": 7,
+"name": "LPU Online",
+"pages": [
+"lovely-professional-university-online",
+"lovely-professional-university-online/courses",
+"lovely-professional-university-online/fees",
+"lovely-professional-university-online/admission",
+"lovely-professional-university-online/online-mba",
+"lovely-professional-university-online/mca",
+"lovely-professional-university-online/bca",
+"lovely-professional-university-online/online-bba",
+"lovely-professional-university-online/m-com",
+"lovely-professional-university-online/ma",
+"lovely-professional-university-online/msc",
+"lovely-professional-university-online/ba",
+"lovely-professional-university-online/online-bca-course",
+"lovely-professional-university-online/online-m-com-course",
+"lovely-professional-university-online/online-mca-course"
+]
+},
+{
+"no": 8,
+"name": "LPU",
+"pages": [
+"lovely-professional-university-phagwara",
+"lovely-professional-university-phagwara/courses",
+"lovely-professional-university-phagwara/admissions",
+"lovely-professional-university-phagwara/placements",
+"lovely-professional-university-phagwara/scholarship",
+"lovely-professional-university-phagwara/infrastructure",
+"lovely-professional-university-phagwara/btech",
+"lovely-professional-university-phagwara/mba",
+"lovely-professional-university-phagwara/mca",
+"lovely-professional-university-phagwara/mtech",
+"lovely-professional-university-phagwara/bba",
+"lovely-professional-university-phagwara/bca",
+"lovely-professional-university-phagwara/b-com",
+"lovely-professional-university-phagwara/b-sc",
+"lovely-professional-university-phagwara/b-a",
+"lovely-professional-university-phagwara/b-a-llb",
+"lovely-professional-university-phagwara/bba-ll-b-hons"
+]
+},
+{
+"no": 9,
+"name": "Punjabi University",
+"pages": [
+"punjabi-university-patiala",
+"punjabi-university-patiala/courses",
+"punjabi-university-patiala/admission"
+]
+},
+{
+"no": 10,
+"name": "VGU Distance",
+"pages": [
+"vgu-odl"
+]
+},
+{
+"no": 11,
+"name": "Amrita Online",
+"pages": [
+"amrita-university-online",
+"amrita-university-online-courses",
+"amrita-university-online-admission",
+"amrita-university-online-fees"
+]
+},
+{
+"no": 12,
+"name": "DY Patil Online",
+"pages": [
+"dy-patil-university-online",
+"dy-patil-university-online/admission",
+"dy-patil-university-online/courses",
+"dy-patil-university-online/fees"
+]
+},
+{
+"no": 13,
+"name": "GLA Online",
+"pages": [
+"gla-university-online",
+"gla-university-online-courses",
+"gla-university-online-admission",
+"gla-university-online-fees"
+]
+},
+{
+"no": 14,
+"name": "Jain Online",
+"pages": [
+"jain-university-online",
+"jain-university-online/admission",
+"jain-university-online/courses",
+"jain-university-online/fees"
+]
+},
+{
+"no": 15,
+"name": "Manipal Online",
+"pages": [
+"manipal-university-online",
+"manipal-university-online/admission",
+"manipal-university-online/courses",
+"manipal-university-online/mba"
+]
+},
+{
+"no": 16,
+"name": "Parul Online",
+"pages": [
+"parul-university-online"
+]
+},
+{
+"no": 17,
+"name": "SASTRA Online",
+"pages": [
+"sastra-university-online"
+]
+},
+{
+"no": 18,
+"name": "SMU Online",
+"pages": [
+"sikkim-manipal-university-online",
+"sikkim-manipal-university-online/admission",
+"sikkim-manipal-university-online/courses",
+"sikkim-manipal-university-online/fees"
+]
+},
+{
+"no": 19,
+"name": "Sharda Online",
+"pages": [
+"sharda-university-online",
+"sharda-university-online/admission",
+"sharda-university-online/courses",
+"sharda-university-online-fees"
+]
+},
+{
+"no": 20,
+"name": "Uttaranchal Online",
+"pages": [
+"uttaranchal-university-online",
+"uttaranchal-university-online/admission",
+"uttaranchal-university-online/courses",
+"uttaranchal-university-online/fees"
+]
+},
+{
+"no": 21,
+"name": "Chitkara Online",
+"pages": [
+"chitkara-university-online"
+]
+},
+{
+"no": 22,
+"name": "KJ Somaiya Online",
+"pages": [
+"k-j-somaiya-institute-of-management-online"
+]
+},
+{
+"no": 23,
+"name": "KUK Online",
+"pages": [
+"kurukshetra-university-online"
+]
+},
+{
+"no": 24,
+"name": "Manav Rachna Online",
+"pages": [
+"manav-rachna-university-online",
+"manav-rachna-university-online/admission",
+"manav-rachna-online/fees"
+]
+},
+{
+"no": 25,
+"name": "Mody Online",
+"pages": [
+"mody-university-online",
+"mody-university-online-courses"
+]
+},
+{
+"no": 26,
+"name": "SPJIMR Online",
+"pages": [
+"spjimr-online"
+]
+},
+{
+"no": 27,
+"name": "SRM Online",
+"pages": [
+"srm-university-online"
+]
+},
+{
+"no": 28,
+"name": "UPES Online",
+"pages": [
+"upes-online"
+]
+},
+{
+"no": 29,
+"name": "VGU Online",
+"pages": [
+"vivekanand-global-university-online",
+"vivekanand-global-university-online/admission",
+"vivekanand-global-university-online/courses"
+]
+},
+{
+"no": 30,
+"name": "Vignan Online",
+"pages": [
+"vignan-university-online"
+]
+},
+{
+"no": 31,
+"name": "DSU Online",
+"pages": [
+"dayananda-sagar-university-dsu-online"
+]
+},
+{
+"no": 32,
+"name": "IIM Ahmedabad",
+"pages": [
+"iim-ahmedabad"
+]
+},
+{
+"no": 33,
+"name": "IIM Kozhikode",
+"pages": [
+"iim-kozhikode"
+]
+},
+{
+"no": 34,
+"name": "IIM Tiruchirappalli",
+"pages": [
+"iim-tiruchirappalli"
+]
+},
+{
+"no": 35,
+"name": "JECRC Online",
+"pages": [
+"jecrc-university-online"
+]
+},
+{
+"no": 36,
+"name": "JMI CDOE",
+"pages": [
+"centre-for-distance-and-open-learning-jamia-millia-islamia"
+]
+},
+{
+"no": 37,
+"name": "KSOU Mysuru",
+"pages": [
+"university-of-mysore-online"
+]
+},
+{
+"no": 38,
+"name": "OP Jindal",
+"pages": [
+"o-p-jindal-global-university"
+]
+},
+{
+"no": 39,
+"name": "Shoolini Online",
+"pages": [
+"shoolini-university-online",
+"shoolini-university-online/admission",
+"shoolini-university-online/courses",
+"shoolini-online/fees"
+]
+},
+{
+"no": 40,
+"name": "Yenepoya Online",
+"pages": [
+"yenepoya-university-online"
+]
+},
+{
+"no": 41,
+"name": "Amity Distance",
+"pages": [
+"amity-school-of-distance-learning"
+]
+},
+{
+"no": 42,
+"name": "BIMTECH Online",
+"pages": [
+"bimtech-online"
+]
+},
+{
+"no": 43,
+"name": "Bharathidasan Online",
+"pages": [
+"bharathidasan-university-online"
+]
+},
+{
+"no": 44,
+"name": "Deakin Online",
+"pages": [
+"deakin-university-online"
+]
+},
+{
+"no": 45,
+"name": "IIIT Bangalore Online",
+"pages": [
+"iiit-bangalore"
+]
+},
+{
+"no": 46,
+"name": "IIM Nagpur",
+"pages": [
+"iim-nagpur"
+]
+},
+{
+"no": 47,
+"name": "SMU Distance",
+"pages": [
+"sikkim-manipal-university-distance-education"
+]
+},
+{
+"no": 48,
+"name": "Shobhit Online",
+"pages": [
+"shobhit-university-online"
+]
+},
+{
+"no": 49,
+"name": "Symbiosis Online",
+"pages": [
+"symbiosis-online",
+"symbiosis-online/admission",
+"symbiosis-online/courses",
+"symbiosis-online/fees"
+]
+},
+{
+"no": 50,
+"name": "VIT Online",
+"pages": [
+"vellore-institute-of-technology-online",
+"vellore-institute-of-technology-online/admission",
+"vellore-institute-of-technology-online/courses",
+"vellore-institute-of-technology-online/fees"
+]
+},
+{
+"no": 51,
+"name": "Bangalore University Online",
+"pages": [
+"bangalore-university-online"
+]
+},
+{
+"no": 52,
+"name": "ICFAI Online",
+"pages": [
+"ifcai-university-online"
+]
+},
+{
+"no": 53,
+"name": "IIM Raipur",
+"pages": [
+"iim-raipur"
+]
+},
+{
+"no": 54,
+"name": "IU International",
+"pages": [
+"iu-international-university-of-applied-sciences-online"
+]
+},
+{
+"no": 55,
+"name": "KL University Online",
+"pages": [
+"koneru-lakshmaiah-education-foundation-university-online-kl-university-online"
+]
+},
+{
+"no": 56,
+"name": "LPU Distance",
+"pages": [
+"lpu-distance-education"
+]
+},
+{
+"no": 57,
+"name": "Madras University Distance",
+"pages": [
+"university-of-madras-institute-of-distance-education"
+]
+},
+{
+"no": 58,
+"name": "NSOU",
+"pages": [
+"netaji-subhas-open-university"
+]
+},
+{
+"no": 59,
+"name": "Periyar Online",
+"pages": [
+"periyar-university-online"
+]
+},
+{
+"no": 60,
+"name": "Welingkar Online",
+"pages": [
+"welingkar-education-online"
+]
+},
+{
+"no": 61,
+"name": "Alagappa Distance",
+"pages": [
+"alagappa-universitys-directorate-of-distance-education"
+]
+},
+{
+"no": 62,
+"name": "Anna University Distance",
+"pages": [
+"anna-university-distance-education"
+]
+},
+{
+"no": 63,
+"name": "BAOU",
+"pages": [
+"dr-babasaheb-ambedkar-open-university"
+]
+},
+{
+"no": 64,
+"name": "BIHER Distance",
+"pages": [
+"bharath-institute-of-higher-education-and-research-distance-learning"
+]
+},
+{
+"no": 65,
+"name": "Bharathiar Distance",
+"pages": [
+"bharathiar-university-school-of-distance-education"
+]
+},
+{
+"no": 66,
+"name": "Datta Meghe Online",
+"pages": [
+"datta-meghe-institute-of-higher-education-and-research-online"
+]
+},
+{
+"no": 67,
+"name": "GITAM Distance",
+"pages": [
+"gitam-university-distance-education"
+]
+},
+{
+"no": 68,
+"name": "GJUST Distance",
+"pages": [
+"guru-jambheshwar-university-of-science-and-technology-directorate-of-distance-education"
+]
+},
+{
+"no": 69,
+"name": "Jain Distance",
+"pages": [
+"jain-university-distance-education"
+]
+},
+{
+"no": 70,
+"name": "Jammu Distance",
+"pages": [
+"jammu-university-distance-education"
+]
+},
+{
+"no": 71,
+"name": "Kalyani Distance",
+"pages": [
+"kalyani-university-distance-education"
+]
+},
+{
+"no": 72,
+"name": "Kashmir Distance",
+"pages": [
+"university-of-kashmir-distance-education"
+]
+},
+{
+"no": 73,
+"name": "Kuvempu Distance",
+"pages": [
+"kuvempu-university-directorate-of-distance-education"
+]
+},
+{
+"no": 74,
+"name": "MDU CODE",
+"pages": [
+"maharshi-dayanand-university-mdu-directorate-of-distance-education"
+]
+},
+{
+"no": 75,
+"name": "Mysore Distance",
+"pages": [
+"university-of-mysore-distance-education"
+]
+},
+{
+"no": 76,
+"name": "NDIM Online",
+"pages": [
+"ndim-institute-online"
+]
+},
+{
+"no": 77,
+"name": "PTU Distance",
+"pages": [
+"punjab-technical-university-ptu-distance-education"
+]
+},
+{
+"no": 78,
+"name": "Periyar Distance",
+"pages": [
+"periyar-university-distance-education"
+]
+},
+{
+"no": 79,
+"name": "Subharti Distance",
+"pages": [
+"swami-vivekanand-subharti-university-distance-education"
+]
+},
+{
+"no": 80,
+"name": "VMOU",
+"pages": [
+"vardhman-mahaveer-open-university-vmou"
+]
+},
+{
+"no": 81,
+"name": "Bharathidasan Distance",
+"pages": [
+"bharathidasan-university-centre-for-distance-education"
+]
+},
+{
+"no": 82,
+"name": "CCSU Distance",
+"pages": [
+"chaudhary-charan-singh-university-distance-learning"
+]
+},
+{
+"no": 83,
+"name": "DAVV Distance",
+"pages": [
+"davv-devi-ahilya-vishwavidyalaya-distance-education"
+]
+},
+{
+"no": 84,
+"name": "Datta Meghe Distance",
+"pages": [
+"datta-meghe-institute-of-higher-education-and-research-distance-learning"
+]
+},
+{
+"no": 85,
+"name": "GITAM Distance Learning",
+"pages": [
+"gandhi-institute-of-technology-and-management-gitam-distance-learning"
+]
+},
+{
+"no": 86,
+"name": "Ganpat Distance",
+"pages": [
+"ganpat-university-distance-learning"
+]
+},
+{
+"no": 87,
+"name": "IASE Distance",
+"pages": [
+"iase-deemed-university-distance-education"
+]
+},
+{
+"no": 88,
+"name": "IGNTU Distance",
+"pages": [
+"igntu-indira-gandhi-national-tribal-university-distance-education"
+]
+},
+{
+"no": 89,
+"name": "JNU Jaipur Distance",
+"pages": [
+"jaipur-national-university-distance-education"
+]
+},
+{
+"no": 90,
+"name": "Jadavpur Distance",
+"pages": [
+"jadavpur-universitys-distance-education"
+]
+},
+{
+"no": 91,
+"name": "Jain Online and Distance",
+"pages": [
+"jain-university-deemed-to-be-online-and-distance-learning"
+]
+},
+{
+"no": 92,
+"name": "Kerala Distance",
+"pages": [
+"university-of-kerala-school-of-distance-education"
+]
+},
+{
+"no": 93,
+"name": "MAHE Online",
+"pages": [
+"mahe-manipal-university-online"
+]
+},
+{
+"no": 94,
+"name": "Mangalayatan Online",
+"pages": [
+"mangalayatan-university-online",
+"mangalayatan-university-online/admission",
+"mangalayatan-university-online/course"
+]
+},
+{
+"no": 95,
+"name": "Nalanda Open University",
+"pages": [
+"nalanda-open-university"
+]
+},
+{
+"no": 96,
+"name": "PSSOU",
+"pages": [
+"pt-sundarlal-sharma-open-university-pssou"
+]
+},
+{
+"no": 97,
+"name": "SCDL",
+"pages": [
+"symbiosis-centre-for-distance-learning"
+]
+},
+{
+"no": 98,
+"name": "Uttarakhand Open University",
+"pages": [
+"uttarakhand-open-university-uou"
+]
+},
+{
+"no": 99,
+"name": "Venkateshwara Open University",
+"pages": [
+"venkateshwara-open-university"
+]
+},
+{
+"no": 100,
+"name": "YCMOU",
+"pages": [
+"yashwantrao-chavan-maharashtra-open-university-ycmou"
+]
+},
+{
+"no": 101,
+"name": "Alliance Online",
+"pages": [
+"alliance-university-online",
+"alliance-university-online/admission",
+"alliance-university-online/courses",
+"alliance-university-online/fees"
+]
+},
+{
+"no": 102,
+"name": "Annamalai Online",
+"pages": [
+"annamalai-university-online"
+]
+},
+{
+"no": 103,
+"name": "Apex Distance",
+"pages": [
+"apex-university-distance-education"
+]
+},
+{
+"no": 104,
+"name": "Bharati Vidyapeeth Online",
+"pages": [
+"bharati-vidyapeeth-university-online"
+]
+},
+{
+"no": 105,
+"name": "DMIHER Online",
+"pages": [
+"dmiher-university-online"
+]
+},
+{
+"no": 106,
+"name": "Galgotias Online",
+"pages": [
+"galgotias-university-online",
+"galgotias-university-online/admission",
+"galgotias-university-online/courses",
+"galgotias-university-online/fee-structure"
+]
+},
+{
+"no": 107,
+"name": "Gokul Global Online",
+"pages": [
+"gokul-global-university-online"
+]
+},
+{
+"no": 108,
+"name": "Gujarat Vidyapith Distance",
+"pages": [
+"gujarat-vidyapith-distance-education"
+]
+},
+{
+"no": 109,
+"name": "IIMT Online",
+"pages": [
+"iimt-university-online"
+]
+},
+{
+"no": 110,
+"name": "Kakatiya Distance",
+"pages": [
+"kakatiya-university-sdlce-school-of-distance-learning-and-continuing-education"
+]
+},
+{
+"no": 111,
+"name": "Mizoram Distance",
+"pages": [
+"mizoram-university-distance-education"
+]
+},
+{
+"no": 112,
+"name": "NIILM Distance",
+"pages": [
+"niilm-university-distance-education"
+]
+},
+{
+"no": 113,
+"name": "Panjab University CDOE",
+"pages": [
+"panjab-university-distance-education"
+]
+},
+{
+"no": 114,
+"name": "AMU Online",
+"pages": [
+"amu-online"
+]
+},
+{
+"no": 115,
+"name": "Andhra University Online",
+"pages": [
+"andhra-university-online",
+"andhra-university-online/admission",
+"andhra-university-online/courses",
+"andhra-university-online/fees"
+]
+},
+{
+"no": 116,
+"name": "Assam Down Town Online",
+"pages": [
+"assam-down-town-university-online"
+]
+},
+{
+"no": 117,
+"name": "Bennett Online",
+"pages": [
+"bennett-university-online",
+"bennett-university-online/admission",
+"bennett-university-online-courses"
+]
+},
+{
+"no": 118,
+"name": "CSJMU Online",
+"pages": [
+"chhatrapati-shahu-ji-maharaj-university-online"
+]
+},
+{
+"no": 119,
+"name": "Christ University Online",
+"pages": [
+"christ-university-online"
+]
+},
+{
+"no": 120,
+"name": "Desh Bhagat Online",
+"pages": [
+"desh-bhagat-university-online"
+]
+},
+{
+"no": 121,
+"name": "Graphic Era Online",
+"pages": [
+"geu-online"
+]
+},
+{
+"no": 122,
+"name": "Gujarat University Online",
+"pages": [
+"gujarat-university-online"
+]
+},
+{
+"no": 123,
+"name": "Guru Kashi Online",
+"pages": [
+"guru-kashi-university-online"
+]
+},
+{
+"no": 124,
+"name": "ISBM Pune",
+"pages": [
+"isbm-pune"
+]
+},
+{
+"no": 125,
+"name": "Integral University Online",
+"pages": [
+"integral-university-online"
+]
+},
+{
+"no": 126,
+"name": "JIIT Online",
+"pages": [
+"jiit-online"
+]
+},
+{
+"no": 127,
+"name": "OP Jindal Online JGU",
+"pages": [
+"op-jindal-global-university-online",
+"jgu-online/admission",
+"jgu-online/courses",
+"jgu-online/fees"
+]
+},
+{
+"no": 128,
+"name": "PP Savani Online",
+"pages": [
+"pp-savani-university-online"
+]
+},
+{
+"no": 129,
+"name": "Sardar Patel ODL",
+"pages": [
+"sardar-patel-university-odl"
+]
+},
+{
+"no": 130,
+"name": "TMU Online",
+"pages": [
+"teerthanker-mahaveer-university-online"
+]
+},
+{
+"no": 131,
+"name": "Andhra University Distance",
+"pages": [
+"andhra-university-school-of-distance-education-aucoe"
+]
+},
+{
+"no": 132,
+"name": "Annamalai Distance",
+"pages": [
+"annamalai-university-distance-education"
+]
+},
+{
+"no": 133,
+"name": "BRAOU Hyderabad",
+"pages": [
+"dr-b-r-ambedkar-open-university-braou-hyderabad"
+]
+},
+{
+"no": 134,
+"name": "Bharati Vidyapeeth Distance",
+"pages": [
+"bharati-vidyapeeth-cdoe"
+]
+},
+{
+"no": 135,
+"name": "Central University Rajasthan Distance",
+"pages": [
+"central-university-of-rajasthan-distance-education"
+]
+},
+{
+"no": 136,
+"name": "Chandigarh University Distance",
+"pages": [
+"chandigarh-university-distance"
+]
+},
+{
+"no": 137,
+"name": "Gujarat University Distance",
+"pages": [
+"gujarat-university-cdoe"
+]
+},
+{
+"no": 138,
+"name": "HNB Garhwal Distance",
+"pages": [
+"hnbgu-hemvati-nandan-bahuguna-garhwal-university-distance-learning"
+]
+},
+{
+"no": 139,
+"name": "JVBI Distance",
+"pages": [
+"jvbi-distance-education"
+]
+},
+{
+"no": 140,
+"name": "Jiwaji Distance",
+"pages": [
+"jiwaji-university-distance-education"
+]
+},
+{
+"no": 141,
+"name": "Kurukshetra Distance",
+"pages": [
+"kurukshetra-university-distance-education"
+]
+},
+{
+"no": 142,
+"name": "MP Bhoj Open",
+"pages": [
+"madhya-pradesh-bhoj-open-university"
+]
+},
+{
+"no": 143,
+"name": "Mumbai University Distance",
+"pages": [
+"mumbai-university-distance-education"
+]
+},
+{
+"no": 144,
+"name": "Punjabi University Distance",
+"pages": [
+"pu-patiala-distance-education"
+]
+},
+{
+"no": 145,
+"name": "UP Rajarshi Tandon Open",
+"pages": [
+"up-rajarshi-tandon-open-university"
+]
+},
+{
+"no": 146,
+"name": "DU SOL",
+"pages": [
+"du-sol",
+"du-sol/admission",
+"du-sol/courses",
+"du-sol/fees",
+"du-sol/mba",
+"du-sol/distance-ba",
+"du-sol/distance-bba"
+]
+},
+{
+"no": 147,
+"name": "GNA University",
+"pages": [
+"gna-university",
+"gna-university/courses",
+"gna-university/btech",
+"gna-university/mba"
+]
+},
+{
+"no": 148,
+"name": "IIM Amritsar",
+"pages": [
+"iim-amritsar"
+]
+},
+{
+"no": 149,
+"name": "IIM Indore",
+"pages": [
+"iim-indore"
+]
+},
+{
+"no": 150,
+"name": "IIM Rohtak",
+"pages": [
+"iim-rohtak"
+]
+},
+{
+"no": 151,
+"name": "Jamia Hamdard CDOE",
+"pages": [
+"centre-for-distance-and-online-education-jamia-hamdard"
+]
+},
+{
+"no": 152,
+"name": "NMIMS Online",
+"pages": [
+"nmims-online",
+"nmims-online/admission",
+"nmims-online/courses",
+"nmims-online/fees",
+"nmims-online/mba"
+]
+},
+{
+"no": 153,
+"name": "Amity Bengaluru",
+"pages": [
+"amity-university-bengaluru",
+"amity-university-bengaluru/admission",
+"amity-university-bengaluru/courses"
+]
+},
+{
+"no": 154,
+"name": "Amity Gurugram",
+"pages": [
+"amity-university-gurugram-manesar",
+"amity-university-gurugram-manesar/admission",
+"amity-university-gurugram-manesar/courses"
+]
+},
+{
+"no": 155,
+"name": "Amity Gwalior",
+"pages": [
+"amity-university-gwalior",
+"amity-university-gwalior/admission",
+"amity-university-gwalior/courses",
+"amity-university-gwalior/hostel-campus"
+]
+},
+{
+"no": 156,
+"name": "Amity Jaipur",
+"pages": [
+"amity-university-jaipur",
+"amity-university-jaipur/admission",
+"amity-university-jaipur/b-tech",
+"amity-university-jaipur/bba",
+"amity-university-jaipur/btech",
+"amity-university-jaipur/courses",
+"amity-university-jaipur/m-tech",
+"amity-university-jaipur/mba",
+"amity-university-jaipur/placements",
+"amity-university-jaipur/scholarships"
+]
+},
+{
+"no": 157,
+"name": "Subharti Distance",
+"pages": [
+"subharti-university-distance-education"
+]
+},
+{
+"no": 158,
+"name": "Amity Lucknow",
+"pages": [
+"amity-university-lucknow",
+"amity-university-lucknow/admission",
+"amity-university-lucknow/b-tech",
+"amity-university-lucknow/ba",
+"amity-university-lucknow/courses",
+"amity-university-lucknow/placement",
+"amity-university-lucknow/scholarship"
+]
+},
+{
+"no": 159,
+"name": "Amity Mumbai",
+"pages": [
+"amity-university-mumbai",
+"amity-university-mumbai/admission",
+"amity-university-mumbai/b-sc",
+"amity-university-mumbai/bba",
+"amity-university-mumbai/btech",
+"amity-university-mumbai/courses",
+"amity-university-mumbai/mba",
+"amity-university-mumbai/mtech",
+"amity-university-mumbai/placement",
+"amity-university-mumbai/scholarship"
+]
+},
+{
+"no": 160,
+"name": "Amity Raipur",
+"pages": [
+"amity-university-raipur",
+"amity-university-raipur/admission",
+"amity-university-raipur/courses",
+"amity-university-raipur/placement",
+"amity-university-raipur/scholarship"
+]
+},
+{
+"no": 161,
+"name": "CU Punjab",
+"pages": [
+"central-university-of-punjab-bathinda",
+"central-university-of-punjab-bathinda/admission",
+"central-university-of-punjab-bathinda/b-tech",
+"central-university-of-punjab-bathinda/ma",
+"central-university-of-punjab-bathinda/mba"
+]
+},
+{
+"no": 162,
+"name": "Thapar Institute",
+"pages": [
+"thapar-institute-of-engineering-and-technology-patiala",
+"thapar-institute-of-engineering-and-technology-patiala/admission",
+"thapar-institute-of-engineering-and-technology-patiala/be/btech",
+"thapar-institute-of-engineering-and-technology-patiala/courses",
+"thapar-institute-of-engineering-and-technology-patiala/mca",
+"thapar-institute-of-engineering-and-technology-patiala/placements"
+]
+},
+{
+"no": 163,
+"name": "Amity Hyderabad",
+"pages": [
+"amity-university-hyderabad",
+"amity-university-hyderabad/admissions",
+"amity-university-hyderabad/courses"
+]
+},
+{
+"no": 164,
+"name": "Amity Kolkata",
+"pages": [
+"amity-university-kolkata"
+]
+},
+{
+"no": 165,
+"name": "Amity Mohali",
+"pages": [
+"amity-university-mohali",
+"amity-university-mohali/admission",
+"amity-university-mohali/ba",
+"amity-university-mohali/bba",
+"amity-university-mohali/bsc",
+"amity-university-mohali/courses",
+"amity-university-mohali/placements",
+"amity-university-mohali/scholarships"
+]
+},
+{
+"no": 166,
+"name": "Amity Noida",
+"pages": [
+"amity-noida",
+"amity-noida/admissions",
+"amity-noida/courses",
+"amity-noida/placements"
+]
+},
+{
+"no": 167,
+"name": "Amity Patna",
+"pages": [
+"amity-patna/amity-university-patna"
+]
+},
+{
+"no": 168,
+"name": "Amity Ranchi",
+"pages": [
+"amity-university-ranchi",
+"amity-university-ranchi/admissions",
+"amity-university-ranchi/courses"
+]
+},
+{
+"no": 169,
+"name": "Amritsar Group",
+"pages": [
+"amritsar-group-of-colleges"
+]
+},
+{
+"no": 170,
+"name": "Chitkara Punjab",
+"pages": [
+"chitkara-university-rajpura",
+"chitkara-university-rajpura/admission",
+"chitkara-university-rajpura/courses"
+]
+},
+{
+"no": 171,
+"name": "DAV Jalandhar",
+"pages": [
+"dav-college-jalandhar",
+"dav-college-jalandhar/admission",
+"dav-college-jalandhar/msc"
+]
+},
+{
+"no": 172,
+"name": "GMC Patiala",
+"pages": [
+"gmc-patiala"
+]
+},
+{
+"no": 173,
+"name": "GNDU Amritsar",
+"pages": [
+"guru-nanak-dev-university-amritsar"
+]
+},
+{
+"no": 174,
+"name": "IIT Ropar",
+"pages": [
+"iit-ropar-indian-institute-of-technology"
+]
+},
+{
+"no": 175,
+"name": "NIPER Mohali",
+"pages": [
+"niper-mohali"
+]
+},
+{
+"no": 176,
+"name": "NIT Jalandhar",
+"pages": [
+"nit-jalandhar",
+"nit-jalandhar/admission"
+]
+},
+{
+"no": 177,
+"name": "PAU Ludhiana",
+"pages": [
+"pau-ludhiana",
+"pau-ludhiana/admission"
+]
+},
+{
+"no": 178,
+"name": "PEC Chandigarh",
+"pages": [
+"punjab-engineering-college-chandigarh",
+"punjab-engineering-college-chandigarh/admission",
+"punjab-engineering-college-chandigarh/courses"
+]
+},
+{
+"no": 179,
+"name": "RGNUL Patiala",
+"pages": [
+"rgnul-patiala",
+"rgnul-patiala/admission"
+]
+},
+{
+"no": 180,
+"name": "Rayat Bahra",
+"pages": [
+"rayat-bahra-university",
+"rayat-bahra-university/admission",
+"rayat-bahra-university/courses"
+]
+},
+{
+"no": 181,
+"name": "Army Institute of Law",
+"pages": [
+"army-institute-of-law"
+]
+},
+{
+"no": 182,
+"name": "Aryans Group",
+"pages": [
+"aryans-group-of-colleges"
+]
+},
+{
+"no": 183,
+"name": "BFUHS Faridkot",
+"pages": [
+"baba-farid-university-of-health-sciences"
+]
+},
+{
+"no": 184,
+"name": "CT University Ludhiana",
+"pages": [
+"ct-university-ludhiana"
+]
+},
+{
+"no": 185,
+"name": "DAVIET Jalandhar",
+"pages": [
+"dayanand-anglo-vedic-institute-of-engineering-and-technologydaviet-jalandhar"
+]
+},
+{
+"no": 186,
+"name": "GGSCW Chandigarh",
+"pages": [
+"guru-gobind-singh-college-for-women"
+]
+},
+{
+"no": 187,
+"name": "Gian Jyoti Group",
+"pages": [
+"gian-jyoti-group-of-institutions"
+]
+},
+{
+"no": 188,
+"name": "Government Medical College Patiala",
+"pages": [
+"government-medical-college-patiala",
+"government-medical-college-patiala/admissions"
+]
+},
+{
+"no": 189,
+"name": "Khalsa College Amritsar",
+"pages": [
+"khalsa-college-amritsar"
+]
+},
+{
+"no": 190,
+"name": "Kings Group Barnala",
+"pages": [
+"kings-group-of-institutions"
+]
+},
+{
+"no": 191,
+"name": "LCET Ludhiana",
+"pages": [
+"lcet-ludhiana"
+]
+},
+{
+"no": 192,
+"name": "Lamrin University",
+"pages": [
+"lamrin-tech-skills-university"
+]
+},
+{
+"no": 193,
+"name": "Ludhiana Group",
+"pages": [
+"ludhiana-group-of-colleges"
+]
+},
+{
+"no": 194,
+"name": "PCTE Ludhiana",
+"pages": [
+"pcte-group-of-institutes-ludhiana"
+]
+},
+{
+"no": 195,
+"name": "Panjab University",
+"pages": [
+"panjab-university",
+"panjab-university/admission",
+"panjab-university/courses",
+"panjab-university/b-pharma",
+"panjab-university/bba",
+"panjab-university/bca",
+"panjab-university/be/btech",
+"panjab-university/hostel-campus",
+"panjab-university/mba",
+"panjab-university/mtech",
+"panjab-university/placements",
+"panjab-university/scholarship"
+]
+},
+{
+"no": 196,
+"name": "Sri Sai Amritsar",
+"pages": [
+"sri-sai-group-of-institutes-amritsar"
+]
+},
+{
+"no": 197,
+"name": "Universal Group Lalru",
+"pages": [
+"universal-group-of-institutions-lalru"
+]
+},
+{
+"no": 198,
+"name": "Adesh University",
+"pages": [
+"adesh-university",
+"adesh-university/admission",
+"adesh-university/courses"
+]
+},
+{
+"no": 199,
+"name": "Akal University",
+"pages": [
+"akal-university-bathinda"
+]
+},
+{
+"no": 200,
+"name": "BD Arya College",
+"pages": [
+"banarsi-dass-arya-college",
+"banarsi-dass-arya-college/admissions",
+"banarsi-dass-arya-college/courses"
+]
+},
+{
+"no": 201,
+"name": "DAV University Jalandhar",
+"pages": [
+"dav-university-jalandhar",
+"dav-university-jalandhar/admission",
+"dav-university-jalandhar/courses"
+]
+},
+{
+"no": 202,
+"name": "Desh Bhagat University",
+"pages": [
+"desh-bhagat-university",
+"desh-bhagat-university/admission",
+"desh-bhagat-university/courses"
+]
+},
+{
+"no": 203,
+"name": "GADVASU Ludhiana",
+"pages": [
+"gadvasu-guru-angad-dev-veterinary-and-animal-sciences-university",
+"gadvasu-guru-angad-dev-veterinary-and-animal-sciences-university/admission",
+"gadvasu-guru-angad-dev-veterinary-and-animal-sciences-university/courses"
+]
+},
+{
+"no": 204,
+"name": "Gulzar Group",
+"pages": [
+"gulzar-group-of-institutions"
+]
+},
+{
+"no": 205,
+"name": "Guru Kashi University",
+"pages": [
+"guru-kashi-university"
+]
+},
+{
+"no": 206,
+"name": "IIT Madras",
+"pages": [
+"iit-madras",
+"iit-madras/admission",
+"iit-madras/courses"
+]
+},
+{
+"no": 207,
+"name": "JECRC University",
+"pages": [
+"jecrc-university-jaipur",
+"jecrc-university-jaipur/admission",
+"jecrc-university-jaipur/courses"
+]
+},
+{
+"no": 208,
+"name": "Plaksha University",
+"pages": [
+"plaksha-university"
+]
+},
+{
+"no": 209,
+"name": "Punjab Group of Colleges",
+"pages": [
+"punjab-group-of-colleges",
+"punjab-group-of-colleges/admission",
+"punjab-group-of-colleges/courses"
+]
+},
+{
+"no": 210,
+"name": "SHUATS Prayagraj",
+"pages": [
+"sam-higginbottom-university-of-agriculture-technology-and-sciences",
+"sam-higginbottom-university-of-agriculture-technology-and-sciences/courses"
+]
+},
+{
+"no": 211,
+"name": "Saraswati Group",
+"pages": [
+"saraswati-group-of-colleges",
+"saraswati-group-of-colleges/admission",
+"saraswati-group-of-colleges/courses"
+]
+},
+{
+"no": 212,
+"name": "BBDU Lucknow",
+"pages": [
+"bbdu-lucknow",
+"bbdu-lucknow/admission",
+"bbdu-lucknow/b-e-b-tech",
+"bbdu-lucknow/courses"
+]
+},
+{
+"no": 213,
+"name": "COER University",
+"pages": [
+"coer-university-roorkee",
+"coer-university-roorkee/admission",
+"coer-university-roorkee/courses"
+]
+},
+{
+"no": 214,
+"name": "Graphic Era University",
+"pages": [
+"graphic-era-university",
+"graphic-era-university/admission",
+"graphic-era-university/courses"
+]
+},
+{
+"no": 215,
+"name": "Haridwar University",
+"pages": [
+"haridwar-university",
+"haridwar-university/admission",
+"haridwar-university/courses"
+]
+},
+{
+"no": 216,
+"name": "Integral University",
+"pages": [
+"integral-university",
+"integral-university/admission",
+"integral-university/courses"
+]
+},
+{
+"no": 217,
+"name": "NIT Uttarakhand",
+"pages": [
+"national-institute-of-technology-uttarakhand",
+"national-institute-of-technology-uttarakhand/admission",
+"national-institute-of-technology-uttarakhand/courses"
+]
+},
+{
+"no": 218,
+"name": "PSIT Kanpur",
+"pages": [
+"psit-kanpur",
+"psit-kanpur/admission",
+"psit-kanpur/courses"
+]
+},
+{
+"no": 219,
+"name": "Rama University",
+"pages": [
+"rama-university",
+"rama-university/admission",
+"rama-university/courses"
+]
+},
+{
+"no": 220,
+"name": "SRMU Lucknow",
+"pages": [
+"shri-ramswaroop-memorial-university",
+"shri-ramswaroop-memorial-university/admission"
+]
+},
+{
+"no": 221,
+"name": "UPES Dehradun",
+"pages": [
+"upes-dehradun",
+"upes-dehradun/admission",
+"upes-dehradun/courses"
+]
+},
+{
+"no": 222,
+"name": "Uttaranchal University",
+"pages": [
+"uttaranchal-university",
+"uttaranchal-university/admissions",
+"uttaranchal-university/courses"
+]
+},
+{
+"no": 223,
+"name": "VIT Vellore",
+"pages": [
+"vit-vellore",
+"vit-vellore/courses",
+"vit-vellore-admission-2026"
+]
+},
+{
+"no": 224,
+"name": "AIIMS Rishikesh",
+"pages": [
+"aiims-rishikesh-all-india-institute-of-medical-sciences",
+"aiims-rishikesh-all-india-institute-of-medical-sciences/admission",
+"aiims-rishikesh-all-india-institute-of-medical-sciences/courses"
+]
+},
+{
+"no": 225,
+"name": "DAV PG College Dehradun",
+"pages": [
+"d-a-v-p-g-college-dehradun",
+"d-a-v-p-g-college-dehradun/admission",
+"d-a-v-p-g-college-dehradun/courses"
+]
+},
+{
+"no": 226,
+"name": "DIT University",
+"pages": [
+"dit-university-dehradun",
+"dit-university-dehradun/admission",
+"dit-university-dehradun/courses"
+]
+},
+{
+"no": 227,
+"name": "Dev Bhoomi Uttarakhand University",
+"pages": [
+"dev-bhoomi-uttarakhand-university",
+"dev-bhoomi-uttarakhand-university/admission",
+"dev-bhoomi-uttarakhand-university/courses"
+]
+},
+{
+"no": 228,
+"name": "Doon University",
+"pages": [
+"doon-university-dehradun",
+"doon-university-dehradun/admission",
+"doon-university-dehradun/course"
+]
+},
+{
+"no": 229,
+"name": "GBPUAT Pantnagar",
+"pages": [
+"gbpant-university-of-agriculture-and-technology",
+"gbpant-university-of-agriculture-and-technology/admission",
+"gbpant-university-of-agriculture-and-technology/courses"
+]
+},
+{
+"no": 230,
+"name": "IIM Kashipur",
+"pages": [
+"iim-kashipur",
+"iim-kashipur/admission",
+"iim-kashipur/courses"
+]
+},
+{
+"no": 231,
+"name": "IIT Roorkee",
+"pages": [
+"iit-roorkee",
+"iit-roorkee/admission",
+"iit-roorkee/courses"
+]
+},
+{
+"no": 232,
+"name": "Quantum University",
+"pages": [
+"quantum-university",
+"quantum-university/admission",
+"quantum-university/courses"
+]
+},
+{
+"no": 233,
+"name": "RIT Roorkee",
+"pages": [
+"rit-roorkee",
+"rit-roorkee/admission",
+"rit-roorkee/courses"
+]
+},
+{
+"no": 234,
+"name": "APG Shimla University",
+"pages": [
+"alakh-prakash-goyal-shimla-university",
+"alakh-prakash-goyal-shimla-university/admission",
+"alakh-prakash-goyal-shimla-university/course"
+]
+},
+{
+"no": 235,
+"name": "Amrapali University",
+"pages": [
+"amrapali-university-haldwani"
+]
+},
+{
+"no": 236,
+"name": "Birla Institute of Applied Sciences",
+"pages": [
+"birla-institute-of-applied-sciences"
+]
+},
+{
+"no": 237,
+"name": "DY Patil University Pune",
+"pages": [
+"d-y-patil-university-pune"
+]
+},
+{
+"no": 238,
+"name": "Doon Business School",
+"pages": [
+"doon-business-school-dehradun",
+"doon-business-school-dehradun/admissions",
+"doon-business-school-dehradun/courses"
+]
+},
+{
+"no": 239,
+"name": "Doon Institute of Engineering and Technology",
+"pages": [
+"doon-institute-of-engineering-and-technology"
+]
+},
+{
+"no": 240,
+"name": "HNB Garhwal University",
+"pages": [
+"hemvati-nandan-bahuguna-garhwal-university",
+"hemvati-nandan-bahuguna-garhwal-university/admission",
+"hemvati-nandan-bahuguna-garhwal-university/courses"
+]
+},
+{
+"no": 241,
+"name": "IIT BHU Varanasi",
+"pages": [
+"indian-institute-of-technology-bhu-varanasi",
+"indian-institute-of-technology-bhu-varanasi/admissions",
+"indian-institute-of-technology-bhu-varanasi/courses"
+]
+},
+{
+"no": 242,
+"name": "IIT Bombay",
+"pages": [
+"iit-bombay-indian-institute-of-technology-mumbai",
+"iit-bombay-indian-institute-of-technology-mumbai/admission",
+"iit-bombay-indian-institute-of-technology-mumbai/courses"
+]
+},
+{
+"no": 243,
+"name": "IIT Delhi",
+"pages": [
+"iit-delhi",
+"iit-delhi/admissions",
+"iit-delhi-indian-institute-of-technology-courses"
+]
+},
+{
+"no": 244,
+"name": "IIT Kanpur",
+"pages": [
+"iit-kanpur",
+"iit-kanpur/admission"
+]
+},
+{
+"no": 245,
+"name": "JBIT Dehradun",
+"pages": [
+"jbit-dehradun"
+]
+},
+{
+"no": 246,
+"name": "Kumaun University",
+"pages": [
+"kumaun-university-nainital",
+"kumaun-university-nainital/admission",
+"kumaun-university-nainital/courses"
+]
+},
+{
+"no": 247,
+"name": "Manipal University Jaipur",
+"pages": [
+"manipal-university-jaipur"
+]
+},
+{
+"no": 248,
+"name": "SGGSWU Fatehgarh Sahib",
+"pages": [
+"sri-guru-granth-sahib-world-university"
+]
+},
+{
+"no": 249,
+"name": "Shoolini University",
+"pages": [
+"shoolini-university"
+]
+},
+{
+"no": 250,
+"name": "Vivekananda Global University",
+"pages": [
+"vivekananda-global-university-jaipur",
+"vivekananda-global-university-jaipur/admission",
+"vivekananda-global-university-jaipur/courses"
+]
+},
+{
+"no": 251,
+"name": "IIM Bangalore",
+"pages": [
+"iim-bangalore"
+]
+},
+{
+"no": 252,
+"name": "IIM Bodh Gaya",
+"pages": [
+"iim-bodh-gaya"
+]
+},
+{
+"no": 253,
+"name": "IIM Calcutta",
+"pages": [
+"iim-calcutta"
+]
+},
+{
+"no": 254,
+"name": "IIM Jammu",
+"pages": [
+"iim-jammu"
+]
+},
+{
+"no": 255,
+"name": "IIM Lucknow",
+"pages": [
+"iim-lucknow"
+]
+},
+{
+"no": 256,
+"name": "IIM Mumbai",
+"pages": [
+"iim-mumbai"
+]
+},
+{
+"no": 257,
+"name": "IIM Ranchi",
+"pages": [
+"iim-ranchi"
+]
+},
+{
+"no": 258,
+"name": "IIM Sambalpur",
+"pages": [
+"iim-sambalpur"
+]
+},
+{
+"no": 259,
+"name": "IIM Shillong",
+"pages": [
+"iim-shillong"
+]
+},
+{
+"no": 260,
+"name": "IIM Sirmaur",
+"pages": [
+"iim-sirmaur"
+]
+},
+{
+"no": 261,
+"name": "IIM Trichy",
+"pages": [
+"iim-trichy"
+]
+},
+{
+"no": 262,
+"name": "IIM Udaipur",
+"pages": [
+"iim-udaipur"
+]
+},
+{
+"no": 263,
+"name": "IIM Visakhapatnam",
+"pages": [
+"iim-visakhapatnam"
+]
+},
+{
+"no": 264,
+"name": "IIT Bhilai",
+"pages": [
+"iit-bhilai"
+]
+},
+{
+"no": 265,
+"name": "IIT Bhubaneswar",
+"pages": [
+"iit-bhubaneswar"
+]
+},
+{
+"no": 266,
+"name": "IIT Dharwad",
+"pages": [
+"iit-dharwad"
+]
+},
+{
+"no": 267,
+"name": "IIT Gandhinagar",
+"pages": [
+"iit-gandhinagar"
+]
+},
+{
+"no": 268,
+"name": "IIT Goa",
+"pages": [
+"iit-goa"
+]
+},
+{
+"no": 269,
+"name": "IIT Guwahati",
+"pages": [
+"iit-guwahati"
+]
+},
+{
+"no": 270,
+"name": "IIT Hyderabad",
+"pages": [
+"iit-hyderabad"
+]
+},
+{
+"no": 271,
+"name": "IIT ISM Dhanbad",
+"pages": [
+"iit-dhanbad-ism"
+]
+},
+{
+"no": 272,
+"name": "IIT Indore",
+"pages": [
+"iit-indore"
+]
+},
+{
+"no": 273,
+"name": "IIT Jammu",
+"pages": [
+"iit-jammu"
+]
+},
+{
+"no": 274,
+"name": "IIT Jodhpur",
+"pages": [
+"iit-jodhpur"
+]
+},
+{
+"no": 275,
+"name": "IIT Kharagpur",
+"pages": [
+"iit-kharagpur"
+]
+},
+{
+"no": 276,
+"name": "IIT Mandi",
+"pages": [
+"iit-mandi"
+]
+},
+{
+"no": 277,
+"name": "IIT Palakkad",
+"pages": [
+"iit-palakkad"
+]
+},
+{
+"no": 278,
+"name": "IIT Patna",
+"pages": [
+"iit-patna"
+]
+},
+{
+"no": 279,
+"name": "IIT Tirupati",
+"pages": [
+"iit-tirupati"
+]
+},
+{
+"no": 280,
+"name": "IIIT Allahabad",
+"pages": [
+"iiit-allahabad"
+]
+},
+{
+"no": 281,
+"name": "IIIT Bhagalpur",
+"pages": [
+"iiit-bhagalpur"
+]
+},
+{
+"no": 282,
+"name": "IIIT Bhopal",
+"pages": [
+"iiit-bhopal"
+]
+},
+{
+"no": 283,
+"name": "IIIT Dharwad",
+"pages": [
+"iiit-dharwad"
+]
+},
+{
+"no": 284,
+"name": "IIIT Guwahati",
+"pages": [
+"iiit-guwahati"
+]
+},
+{
+"no": 285,
+"name": "IIIT Kalyani",
+"pages": [
+"iiit-kalyani"
+]
+},
+{
+"no": 286,
+"name": "IIIT Kota",
+"pages": [
+"iiit-kota"
+]
+},
+{
+"no": 287,
+"name": "IIIT Kottayam",
+"pages": [
+"iiit-kottayam"
+]
+},
+{
+"no": 288,
+"name": "IIIT Lucknow",
+"pages": [
+"iiit-lucknow"
+]
+},
+{
+"no": 289,
+"name": "IIIT Manipur",
+"pages": [
+"iiit-manipur"
+]
+},
+{
+"no": 290,
+"name": "IIIT Nagpur",
+"pages": [
+"iiit-nagpur"
+]
+},
+{
+"no": 291,
+"name": "IIIT Pune",
+"pages": [
+"iiit-pune"
+]
+},
+{
+"no": 292,
+"name": "IIIT Raichur",
+"pages": [
+"iiit-raichur"
+]
+},
+{
+"no": 293,
+"name": "IIIT Ranchi",
+"pages": [
+"iiit-ranchi"
+]
+},
+{
+"no": 294,
+"name": "IIIT Sonepat",
+"pages": [
+"iiit-sonepat"
+]
+},
+{
+"no": 295,
+"name": "IIIT Sri City",
+"pages": [
+"iiit-sri-city"
+]
+},
+{
+"no": 296,
+"name": "IIIT Trichy",
+"pages": [
+"iiit-trichy"
+]
+},
+{
+"no": 297,
+"name": "IIIT Una",
+"pages": [
+"iiit-una"
+]
+},
+{
+"no": 298,
+"name": "IIIT Vadodara",
+"pages": [
+"iiit-vadodara"
+]
+},
+{
+"no": 299,
+"name": "IIITDM Jabalpur",
+"pages": [
+"iiitdm-jabalpur"
+]
+},
+{
+"no": 300,
+"name": "IIITDM Kancheepuram",
+"pages": [
+"iiitdm-kancheepuram"
+]
+},
+{
+"no": 301,
+"name": "IIITDM Kurnool",
+"pages": [
+"iiitdm-kurnool"
+]
+},
+{
+"no": 302,
+"name": "IIITM Gwalior",
+"pages": [
+"iiitm-gwalior"
+]
+},
+{
+"no": 303,
+"name": "MNIT Jaipur",
+"pages": [
+"mnit-jaipur"
+]
+},
+{
+"no": 304,
+"name": "MNNIT Allahabad",
+"pages": [
+"mnnit-allahabad"
+]
+},
+{
+"no": 305,
+"name": "NIT Agartala",
+"pages": [
+"nit-agartala"
+]
+},
+{
+"no": 306,
+"name": "NIT Andhra Pradesh",
+"pages": [
+"nit-andhra-pradesh"
+]
+},
+{
+"no": 307,
+"name": "NIT Arunachal Pradesh",
+"pages": [
+"nit-arunachal-pradesh"
+]
+},
+{
+"no": 308,
+"name": "NIT Bhopal",
+"pages": [
+"nit-bhopal"
+]
+},
+{
+"no": 309,
+"name": "NIT Calicut",
+"pages": [
+"nit-calicut"
+]
+},
+{
+"no": 310,
+"name": "NIT Delhi",
+"pages": [
+"nit-delhi"
+]
+},
+{
+"no": 311,
+"name": "NIT Durgapur",
+"pages": [
+"nit-durgapur"
+]
+},
+{
+"no": 312,
+"name": "NIT Goa",
+"pages": [
+"nit-goa"
+]
+},
+{
+"no": 313,
+"name": "NIT Hamirpur",
+"pages": [
+"nit-hamirpur"
+]
+},
+{
+"no": 314,
+"name": "NIT Jamshedpur",
+"pages": [
+"nit-jamshedpur"
+]
+},
+{
+"no": 315,
+"name": "NIT Kurukshetra",
+"pages": [
+"nit-kurukshetra"
+]
+},
+{
+"no": 316,
+"name": "NIT Manipur",
+"pages": [
+"nit-manipur"
+]
+},
+{
+"no": 317,
+"name": "NIT Meghalaya",
+"pages": [
+"nit-meghalaya"
+]
+},
+{
+"no": 318,
+"name": "NIT Mizoram",
+"pages": [
+"nit-mizoram"
+]
+},
+{
+"no": 319,
+"name": "NIT Nagaland",
+"pages": [
+"nit-nagaland"
+]
+},
+{
+"no": 320,
+"name": "NIT Puducherry",
+"pages": [
+"nit-puducherry"
+]
+},
+{
+"no": 321,
+"name": "NIT Raipur",
+"pages": [
+"nit-raipur"
+]
+},
+{
+"no": 322,
+"name": "NIT Rourkela",
+"pages": [
+"nit-rourkela"
+]
+},
+{
+"no": 323,
+"name": "NIT Sikkim",
+"pages": [
+"nit-sikkim"
+]
+},
+{
+"no": 324,
+"name": "NIT Silchar",
+"pages": [
+"nit-silchar"
+]
+},
+{
+"no": 325,
+"name": "NIT Srinagar",
+"pages": [
+"nit-srinagar"
+]
+},
+{
+"no": 326,
+"name": "NIT Surathkal",
+"pages": [
+"nit-surathkal"
+]
+},
+{
+"no": 327,
+"name": "NIT Trichy",
+"pages": [
+"nit-trichy"
+]
+},
+{
+"no": 328,
+"name": "NIT Warangal",
+"pages": [
+"nit-warangal"
+]
+},
+{
+"no": 329,
+"name": "SVNIT Surat",
+"pages": [
+"sardar-vallabhbhai-national-institute-of-technology-surat"
+]
+},
+{
+"no": 330,
+"name": "VNIT Nagpur",
+"pages": [
+"vnit-nagpur"
+]
+},
+{
+"no": 331,
+"name": "Aligarh Muslim University",
+"pages": [
+"aligarh-muslim-university"
+]
+},
+{
+"no": 332,
+"name": "Allahabad University",
+"pages": [
+"allahabad-university"
+]
+},
+{
+"no": 333,
+"name": "Anna University",
+"pages": [
+"anna-university-chennai"
+]
+},
+{
+"no": 334,
+"name": "BBAU Lucknow",
+"pages": [
+"bbau-lucknow"
+]
+},
+{
+"no": 335,
+"name": "BHU Varanasi",
+"pages": [
+"banaras-hindu-university-varanasi"
+]
+},
+{
+"no": 336,
+"name": "BITS Pilani",
+"pages": [
+"bbits-pilani-birla-institute-of-technology-and-science-birla-institute-of-technology-and-science"
+]
+},
+{
+"no": 337,
+"name": "Calcutta University",
+"pages": [
+"calcutta-university-kolkata"
+]
+},
+{
+"no": 338,
+"name": "Central Sanskrit University Jaipur",
+"pages": [
+"central-sanskrit-university-jaipur-campus"
+]
+},
+{
+"no": 339,
+"name": "Central University of Haryana",
+"pages": [
+"central-university-of-haryana"
+]
+},
+{
+"no": 340,
+"name": "Central University of Rajasthan",
+"pages": [
+"central-university-of-rajasthan"
+]
+},
+{
+"no": 341,
+"name": "DY Patil B School",
+"pages": [
+"d-y-patil-b-school"
+]
+},
+{
+"no": 342,
+"name": "Delhi University",
+"pages": [
+"delhi-university-du"
+]
+},
+{
+"no": 343,
+"name": "FMS Delhi",
+"pages": [
+"fms-delhi"
+]
+},
+{
+"no": 344,
+"name": "HBTU Kanpur",
+"pages": [
+"hbtu-kanpur"
+]
+},
+{
+"no": 345,
+"name": "IBI Greater Noida",
+"pages": [
+"ibi-greater-noida"
+]
+},
+{
+"no": 346,
+"name": "IIEBM Pune",
+"pages": [
+"iiebm-pune"
+]
+},
+{
+"no": 347,
+"name": "IMT Ghaziabad",
+"pages": [
+"imt-ghaziabad"
+]
+},
+{
+"no": 348,
+"name": "ISMS Pune",
+"pages": [
+"isms-pune"
+]
+},
+{
+"no": 349,
+"name": "JNU Delhi",
+"pages": [
+"jawaharlal-nehru-university-delhi"
+]
+},
+{
+"no": 350,
+"name": "Jadavpur University",
+"pages": [
+"jadavpur-university-kolkata"
+]
+},
+{
+"no": 351,
+"name": "Jamia Millia Islamia",
+"pages": [
+"jamia-millia-islamia-delhi"
+]
+},
+{
+"no": 352,
+"name": "KIT Kanpur",
+"pages": [
+"kanpur-institute-of-technology"
+]
+},
+{
+"no": 353,
+"name": "MDI Gurgaon",
+"pages": [
+"mdi-gurgaon"
+]
+},
+{
+"no": 354,
+"name": "NIFT",
+"pages": [
+"national-institute-of-fashion-technology"
+]
+},
+{
+"no": 355,
+"name": "NMIMS Mumbai",
+"pages": [
+"nmims-mumbai"
+]
+},
+{
+"no": 356,
+"name": "RLBCAU Jhansi",
+"pages": [
+"rani-lakshmi-bai-central-agricultural-university"
+]
+},
+{
+"no": 357,
+"name": "SLBS Sanskrit University",
+"pages": [
+"shri-lal-bahadur-shastri-national-sanskrit-university"
+]
+},
+{
+"no": 358,
+"name": "SPJIMR Mumbai",
+"pages": [
+"s-p-jain-institute-of-management-and-research-mumbai"
+]
+},
+{
+"no": 359,
+"name": "TAPMI Manipal",
+"pages": [
+"t-a-pai-management-institute-manipal-mahe"
+]
+},
+{
+"no": 360,
+"name": "Taxila Business School",
+"pages": [
+"taxila-business-school"
+]
+},
+{
+"no": 361,
+"name": "Visva Bharati",
+"pages": [
+"visva-bharati"
+]
+},
+{
+"no": 362,
+"name": "Welingkar Mumbai",
+"pages": [
+"welingkar-mumbai"
+]
+},
+{
+"no": 363,
+"name": "XIMB Bhubaneswar",
+"pages": [
+"xavier-institute-of-management-bhubaneswar"
+]
+},
+{
+"no": 364,
+"name": "XLRI Jamshedpur",
+"pages": [
+"xlri-jamshedpur"
+]
+},
+{
+"no": 365,
+"name": "BFIT Dehradun",
+"pages": [
+"bfit-technical-campus-dehradun"
+]
+},
+{
+"no": 366,
+"name": "BIS College of Pharmacy",
+"pages": [
+"b-i-s-college-of-pharmacy"
+]
+},
+{
+"no": 367,
+"name": "BRD College",
+"pages": [
+"b-r-d-college-of-management-and-sciences"
+]
+},
+{
+"no": 368,
+"name": "BSM College Roorkee",
+"pages": [
+"balwant-singh-mukhiya-college-of-engineering-roorkee"
+]
+},
+{
+"no": 369,
+"name": "CU Lucknow Unnao",
+"pages": [
+"chandigarh-university-lucknow"
+]
+},
+{
+"no": 370,
+"name": "Chandigarh College Of Pharmacy",
+"pages": [
+"chandigarh-college-of-pharmacy"
+]
+},
+{
+"no": 371,
+"name": "FDDI Fursatganj",
+"pages": [
+"footwear-design-and-development-institute-fursatganj-amethi"
+]
+},
+{
+"no": 372,
+"name": "Frankfinn Rajouri Garden",
+"pages": [
+"frankfinn-institute-of-air-hostess-training-rajouri-garden-delhi"
+]
+},
+{
+"no": 373,
+"name": "GHG Khalsa College",
+"pages": [
+"g-h-g-khalsa-college"
+]
+},
+{
+"no": 374,
+"name": "GLA University",
+"pages": [
+"gla-university"
+]
+},
+{
+"no": 375,
+"name": "GMC Patiala",
+"pages": [
+"government-medical-collegegmc-patiala/courses"
+]
+},
+{
+"no": 376,
+"name": "GNDU Online",
+"pages": [
+"gndu-online"
+]
+},
+{
+"no": 377,
+"name": "GRD Uttarakhand University",
+"pages": [
+"grd-uttarakhand-university-dehradun"
+]
+},
+{
+"no": 378,
+"name": "ICFAI Dehradun",
+"pages": [
+"icfai-university-dehradun"
+]
+},
+{
+"no": 379,
+"name": "IKG PTU",
+"pages": [
+"i-k-gujral-punjab-technical-university-ptu-punjab"
+]
+},
+{
+"no": 380,
+"name": "IMS Roorkee",
+"pages": [
+"institute-of-management-studies-roorkee"
+]
+},
+{
+"no": 381,
+"name": "IMS Unison University",
+"pages": [
+"ims-unison-university-dehradun"
+]
+},
+{
+"no": 382,
+"name": "Invertis University",
+"pages": [
+"invertis-university-bareilly"
+]
+},
+{
+"no": 383,
+"name": "KSOU Mysore",
+"pages": [
+"ksou-mysore"
+]
+},
+{
+"no": 384,
+"name": "Khalsa College Of Pharmacy Amritsar",
+"pages": [
+"khalsa-college-of-pharmacy-amritsar"
+]
+},
+{
+"no": 385,
+"name": "Kukreja Institute",
+"pages": [
+"kukreja-institute-of-hotel-management-and-catering-technology-dehradun"
+]
+},
+{
+"no": 386,
+"name": "MIT ADT University",
+"pages": [
+"mit-adt-university"
+]
+},
+{
+"no": 387,
+"name": "MIT WPU",
+"pages": [
+"mit-wpu"
+]
+},
+{
+"no": 388,
+"name": "Mahadevi Institute",
+"pages": [
+"mahadevi-institute-of-technology-dehradun"
+]
+},
+{
+"no": 389,
+"name": "Nimbus Academy",
+"pages": [
+"nimbus-academy-of-management-dehradun"
+]
+},
+{
+"no": 390,
+"name": "Presidency University Bangalore",
+"pages": [
+"presidency-university-bangalore"
+]
+},
+{
+"no": 391,
+"name": "RBB Subharti University",
+"pages": [
+"ras-bihari-bose-subharti-university-dehradun"
+]
+},
+{
+"no": 392,
+"name": "RIMT University",
+"pages": [
+"rimt-university"
+]
+},
+{
+"no": 393,
+"name": "Roorkee College Of Pharmacy",
+"pages": [
+"roorkee-college-of-pharmacy"
+]
+},
+{
+"no": 394,
+"name": "SGRR University",
+"pages": [
+"shri-guru-ram-rai-university"
+]
+},
+{
+"no": 395,
+"name": "SRHU Dehradun",
+"pages": [
+"swami-rama-himalayan-university-dehradun"
+]
+},
+{
+"no": 396,
+"name": "Sant Baba Bhag Singh University",
+"pages": [
+"sant-baba-bhag-singh-university-jalandhar"
+]
+},
+{
+"no": 397,
+"name": "Saroj International University",
+"pages": [
+"saroj-international-university"
+]
+},
+{
+"no": 398,
+"name": "Shivalik College Of Engineering",
+"pages": [
+"shivalik-college-of-engineering"
+]
+},
+{
+"no": 399,
+"name": "TMU Moradabad",
+"pages": [
+"teerthanker-mahaveer-university"
+]
+},
+{
+"no": 400,
+"name": "Techno Institute Lucknow",
+"pages": [
+"techno-institute-of-higher-studies-lucknow"
+]
+},
+{
+"no": 401,
+"name": "Tulas University",
+"pages": [
+"tulas-university-dehradun"
+]
+},
+{
+"no": 402,
+"name": "University of Patanjali",
+"pages": [
+"university-of-patanjali-haridwar"
+]
+},
+{
+"no": 403,
+"name": "Uttarakhand Sanskrit University",
+"pages": [
+"uttarakhand-sanskrit-university"
+]
+},
+{
+"no": 404,
+"name": "VMS College of Pharmacy",
+"pages": [
+"vms-college-of-pharmacy"
+]
+},
+{
+"no": 405,
+"name": "Adamas University",
+"pages": [
+"adamas-university-kolkata"
+]
+},
+{
+"no": 406,
+"name": "BBIT Kolkata",
+"pages": [
+"bbit-budge-budge-institute-of-technology-kolkata"
+]
+},
+{
+"no": 407,
+"name": "BIMS Burdwan",
+"pages": [
+"burdwan-institute-of-management-and-computer-science-bardhaman"
+]
+},
+{
+"no": 408,
+"name": "BP Poddar Institute",
+"pages": [
+"b-p-poddar-institute-of-management-and-technology-kolkata"
+]
+},
+{
+"no": 409,
+"name": "Brainware University",
+"pages": [
+"brainware-university-kolkata"
+]
+},
+{
+"no": 410,
+"name": "CIEM Kolkata",
+"pages": [
+"calcutta-institute-of-engineering-management-kolkata"
+]
+},
+{
+"no": 411,
+"name": "CIT Howrah",
+"pages": [
+"calcutta-institute-of-technology-howrah-maidan-kolkata"
+]
+},
+{
+"no": 412,
+"name": "Calcutta Business School",
+"pages": [
+"calcutta-business-school-kolkata"
+]
+},
+{
+"no": 413,
+"name": "Camellia Institute of Technology",
+"pages": [
+"camellia-institute-of-technology-kolkata"
+]
+},
+{
+"no": 414,
+"name": "Dayananda Sagar University",
+"pages": [
+"dayananda-sagar-university"
+]
+},
+{
+"no": 415,
+"name": "Delhi University page 2",
+"pages": [
+"delhi-university/delhi-university"
+]
+},
+{
+"no": 416,
+"name": "Era University Lucknow",
+"pages": [
+"era-university-lucknow"
+]
+},
+{
+"no": 417,
+"name": "FIEM Kolkata",
+"pages": [
+"future-institute-of-engineering-and-management-kolkata"
+]
+},
+{
+"no": 418,
+"name": "Future Institute of Technology",
+"pages": [
+"future-institute-of-technology-garia-kolkata"
+]
+},
+{
+"no": 419,
+"name": "George College Sealdah",
+"pages": [
+"george-college-kolkata"
+]
+},
+{
+"no": 420,
+"name": "George College of Management and Science",
+"pages": [
+"george-college-of-management-and-science-kolkata"
+]
+},
+{
+"no": 421,
+"name": "Heritage Institute of Technology",
+"pages": [
+"heritage-institute-of-technology-kolkata"
+]
+},
+{
+"no": 422,
+"name": "IEM Kolkata",
+"pages": [
+"institute-of-engineering-and-management-kolkata"
+]
+},
+{
+"no": 423,
+"name": "IGNOU Fees",
+"pages": [
+"ignou-fees"
+]
+},
+{
+"no": 424,
+"name": "IMS Kolkata",
+"pages": [
+"institute-of-management-study-kolkata"
+]
+},
+{
+"no": 425,
+"name": "Jain University",
+"pages": [
+"jain-university-bangalore"
+]
+},
+{
+"no": 426,
+"name": "Kingston Educational Institute",
+"pages": [
+"kingston-educational-institute-kolkata"
+]
+},
+{
+"no": 427,
+"name": "Kingston Law College",
+"pages": [
+"kingston-law-college-kolkata"
+]
+},
+{
+"no": 428,
+"name": "MAKAUT Kolkata",
+"pages": [
+"makaut-maulana-abul-kalam-azad-university-of-technology-kolkata"
+]
+},
+{
+"no": 429,
+"name": "Meghnad Saha Institute",
+"pages": [
+"meghnad-saha-institute-of-technology-kolkata"
+]
+},
+{
+"no": 430,
+"name": "Mohan Babu University",
+"pages": [
+"mohan-babu-university"
+]
+},
+{
+"no": 431,
+"name": "NSEC Kolkata",
+"pages": [
+"netaji-subhash-engineering-college-kolkata"
+]
+},
+{
+"no": 432,
+"name": "Neotia University",
+"pages": [
+"the-neotia-university-kolkata"
+]
+},
+{
+"no": 433,
+"name": "RGNAU",
+"pages": [
+"rgnau/rgnau"
+]
+},
+{
+"no": 434,
+"name": "Ramaiah University",
+"pages": [
+"ramaiah-university-of-applied-sciences"
+]
+},
+{
+"no": 435,
+"name": "Sister Nivedita University",
+"pages": [
+"sister-nivedita-university-kolkata"
+]
+},
+{
+"no": 436,
+"name": "St Xaviers University Kolkata",
+"pages": [
+"st-xavier-s-university-kolkata"
+]
+},
+{
+"no": 437,
+"name": "SurTech Kolkata",
+"pages": [
+"sur-institute-of-technology-and-sports-complex-dum-dum-kolkata"
+]
+},
+{
+"no": 438,
+"name": "Techno India University",
+"pages": [
+"techno-india-university-kolkata"
+]
+},
+{
+"no": 439,
+"name": "UEM Kolkata",
+"pages": [
+"uem-kolkata"
+]
+}
+]
