@@ -42,6 +42,47 @@ function findPath(doc, text) {
   return hits.length === 1 ? hits[0] : null;
 }
 
+const DEC_START = new Date('2026-11-30T18:30:00.000Z'); // 2026-12-01 00:00:00 IST
+const DEC_END = new Date('2026-12-31T18:29:59.999Z');   // 2026-12-31 23:59:59.999 IST
+
+function isInDec2026(val) {
+  if (val == null) return false;
+  const d = val instanceof Date ? val : new Date(val);
+  return !Number.isNaN(d.getTime()) && d >= DEC_START && d <= DEC_END;
+}
+
+function randomDec2026Date() {
+  const day = 1 + Math.floor(Math.random() * 31);      // Dec 1 - Dec 31
+  const istHour = 9 + Math.floor(Math.random() * 11);  // 09:00 - 19:59 IST
+  const min = Math.floor(Math.random() * 60);
+  const sec = Math.floor(Math.random() * 60);
+  const ms = Math.floor(Math.random() * 1000);
+  // Convert IST to UTC (-05:30)
+  return new Date(Date.UTC(2026, 11, day, istHour - 5, min - 30, sec, ms));
+}
+
+function planDateAdjustment(doc, slug, decDateBySlug) {
+  const set = {}, old = {};
+  const needUpdatedAt = !isInDec2026(doc.updatedAt);
+  const needModifiedDate = doc.modifiedDate !== undefined && !isInDec2026(doc.modifiedDate);
+  if (!needUpdatedAt && !needModifiedDate) return { set, old, needsChange: false };
+
+  let target = decDateBySlug.get(slug);
+  if (!target) {
+    target = randomDec2026Date();
+    decDateBySlug.set(slug, target);
+  }
+  if (needUpdatedAt) {
+    set.updatedAt = target;
+    old.updatedAt = doc.updatedAt ?? null;
+  }
+  if (needModifiedDate) {
+    set.modifiedDate = target;
+    old.modifiedDate = doc.modifiedDate;
+  }
+  return { set, old, needsChange: true };
+}
+
 // Database ki date fields (updatedAt, updated_at, createdAt, modifiedDate, publishedAt...)
 const DATE_FIELD = /(^|\.)([a-z]*_?(updated|created|modified|published|deleted|approved|edited)[a-z]*|[a-zA-Z_]*(At|_at|Date|_date)|date|timestamp)$/;
 
@@ -112,8 +153,11 @@ async function run(db, mode, colleges, log = console.log) {
       if (b.undone || !want.has(b.slug)) continue;
       let ok = true;
       for (const [p, from] of Object.entries(b.old)) {
-        // sirf tab wapas karo jab wahan abhi bhi humara daala hua text ho
-        const r = await db.collection(b.collection).updateOne({ slug: b.slug, [p]: b.set[p] }, { $set: { [p]: from } });
+        const isDateKey = p === 'updatedAt' || p === 'modifiedDate';
+        const matchVal = isDateKey && typeof b.set[p] === 'string' ? new Date(b.set[p]) : b.set[p];
+        const restoreVal = isDateKey && typeof from === 'string' ? new Date(from) : from;
+        // sirf tab wapas karo jab wahan abhi bhi humara daala hua text/date ho
+        const r = await db.collection(b.collection).updateOne({ slug: b.slug, [p]: matchVal }, { $set: { [p]: restoreVal } });
         if (r.matchedCount) n++; else { skip++; ok = false; log(`  chhoda: ${b.slug} ${p}`); }
       }
       if (ok) fs.writeFileSync(path.join(BACKUP, f), JSON.stringify({ ...b, undone: true }));
@@ -123,7 +167,8 @@ async function run(db, mode, colleges, log = console.log) {
   }
 
   const docs = await load(db, names, colleges.flatMap((c) => c.pages));
-  const T = { colleges: 0, full: 0, pages: 0, total: 0, right: 0, todo: 0, missing: 0, noPage: 0 };
+  const decDateBySlug = new Map();
+  const T = { colleges: 0, full: 0, pages: 0, total: 0, right: 0, todo: 0, missing: 0, noPage: 0, dateKeep: 0, dateChange: 0 };
   const rows = [];
   const line = (a, b, c, d, e) => log(`${String(a).padEnd(5)}${String(b).slice(0, 38).padEnd(40)}${String(c).padEnd(8)}${String(d).padEnd(12)}${e}`);
   if (mode !== 'status') line('No.', 'College', 'Pages', mode === 'check' ? 'Badlega' : 'Sahi text', 'Haal');
@@ -136,6 +181,9 @@ async function run(db, mode, colleges, log = console.log) {
       const d = docs[name][s] || [];
       if (d.length !== 1) { noPage++; rows.push([c.no, c.name, name, s, d.length ? 'ek se zyada page' : 'page nahi mila', '', '']); continue; }
       seen.add(s);
+      const datePlan = planDateAdjustment(d[0], s, decDateBySlug);
+      if (datePlan.needsChange) T.dateChange++;
+      else T.dateKeep++;
       let r = plan(d[0], fields);
       for (let pass = 0; mode === 'apply' && pass < 3 && Object.keys(r.set).length; pass++) {
         const file = path.join(BACKUP, `${Date.now()}_${pass}_${name}_${s.replace(/[^\w.-]+/g, '__')}.json`);
@@ -143,6 +191,12 @@ async function run(db, mode, colleges, log = console.log) {
         const u = await db.collection(name).updateOne({ _id: d[0]._id, ...r.old }, { $set: r.set });
         if (u.matchedCount !== 1) fs.unlinkSync(file);
         r = plan(await db.collection(name).findOne({ _id: d[0]._id }), fields); // database se dobara padhkar check
+      }
+      if (mode === 'apply' && datePlan.needsChange) {
+        const file = path.join(BACKUP, `${Date.now()}_date_${name}_${s.replace(/[^\w.-]+/g, '__')}.json`);
+        fs.writeFileSync(file, JSON.stringify({ collection: name, slug: s, old: datePlan.old, set: datePlan.set }));
+        const uDate = await db.collection(name).updateOne({ _id: d[0]._id, ...datePlan.old }, { $set: datePlan.set });
+        if (uDate.matchedCount !== 1) fs.unlinkSync(file);
       }
       total += Object.keys(fields).length; right += r.already; missing += r.missing.length; todo += Object.keys(r.set).length;
       r.missing.forEach((p) => rows.push([c.no, c.name, name, s, 'text match nahi hua', p, fields[p][0].replace(/<[^>]+>/g, ' ').slice(0, 200)]));
@@ -165,7 +219,10 @@ async function run(db, mode, colleges, log = console.log) {
     if (left.length) log(`Abhi shuru nahi hue batch: ${left.join(', ')}`);
     return T;
   }
-  if (colleges.length > 1) log(`\nTOTAL: ${T.pages} pages found | ${T.right} texts updated | ${T.todo} ${mode === 'check' ? 'will change' : 'pending'} | ${T.missing} did not match | ${T.noPage} pages not found (both tables)`);
+  if (colleges.length > 1) {
+    log(`\nTOTAL: ${T.pages} pages found | ${T.right} texts updated | ${T.todo} ${mode === 'check' ? 'will change' : 'pending'} | ${T.missing} did not match | ${T.noPage} pages not found (both tables)`);
+    log(`DATES (Dec 2026 rule): ${T.dateKeep} docs already in Dec 2026 (untouched) | ${T.dateChange} docs outside Dec 2026 (${mode === 'check' ? 'will adjust to Dec 2026' : 'adjusted to Dec 2026'})`);
+  }
   const q = (v) => `"${String(v).replace(/"/g, '""')}"`;
   fs.writeFileSync(path.join(__dirname, 'report.csv'), '\ufeff' + [['No.', 'College', 'collection', 'page', 'kya hua', 'field', 'purana text'], ...rows].map((r) => r.map(q).join(',')).join('\n'));
   log(mode === 'check' ? '\nYe sirf CHECK tha, kuch nahi badla.' : `\nPoore ho gaye: ${T.full} / ${T.colleges} college`);
